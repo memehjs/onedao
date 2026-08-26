@@ -1,68 +1,117 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>隐私政策</title>
+    <title>XAudioPlayer Privacy Policy</title>
     <style>
       body {
         font-family:
-          system-ui,
-          -apple-system,
-          sans-serif;
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
         max-width: 800px;
         margin: 40px auto;
-        padding: 0 20px;
-        line-height: 1.7;
-        color: #222;
+        padding: 20px;
+        line-height: 1.8;
+        color: #333;
       }
       h1 {
-        font-size: 24px;
+        color: #1a73e8;
       }
       h2 {
-        font-size: 18px;
-        margin-top: 28px;
+        color: #202124;
+        margin-top: 30px;
+      }
+      .updated {
+        color: #666;
+        font-size: 0.9em;
       }
     </style>
   </head>
   <body>
-    <h1>隐私政策</h1>
+    <h1>XAudioPlayer Privacy Policy</h1>
+    <p class="updated">Last updated: August 26, 2026</p>
 
-    <h2>1.概述</h2>
+    <h2>Overview</h2>
     <p>
-      本 X Audiobook
-      Player（以下简称“本应用”）为本地有声书播放工具。本应用尊重并保护所有用户的隐私，本应用<strong>不会收集、上传、转发任何用户个人身份信息至外部服务器</strong>。所有音频、播放进度、配置全部保存在用户设备本地。
+      XAudioPlayer is a local audiobook player that does not collect, transmit,
+      or share any personal user data. This app is designed to respect your
+      privacy.
     </p>
 
-    <h2>2.应用获取的权限及用途</h2>
+    <h2>Data We Store Locally</h2>
+    <p>
+      The following information is stored solely on your device and is never
+      transmitted to any server:
+    </p>
+    <ul>
+      <li>User preferences (language, theme, playback speed)</li>
+      <li>Bookmarks and playback progress</li>
+      <li>Sleep timer settings</li>
+      <li>Book source configurations</li>
+    </ul>
+
+    <h2>Permissions We Use</h2>
+    <p>XAudioPlayer requires certain permissions to function properly:</p>
+
+    <h3>Storage Access</h3>
     <ul>
       <li>
-        <strong>读取设备媒体文件权限</strong
-        >：仅用于读取您手机本地存储的音频、有声书文件，该文件读取仅在设备本地完成，不会上传到任何网络服务器。
+        <strong>READ_EXTERNAL_STORAGE / MANAGE_EXTERNAL_STORAGE</strong>:
+        Required to access your audiobook files stored on your device.
       </li>
       <li>
-        <strong>存储权限</strong
-        >：用于保存播放进度、软件设置，全部数据仅存于本机。
+        <strong>WRITE_EXTERNAL_STORAGE</strong>: Required to save bookmarks and
+        playback progress.
       </li>
     </ul>
-    <p>本应用<strong>不会申请位置、通讯录、相机、麦克风等无关权限</strong>。</p>
 
-    <h2>3.不收集的数据</h2>
+    <h2>Background Playback</h2>
+    <ul>
+      <li>
+        <strong>FOREGROUND_SERVICE / FOREGROUND_SERVICE_MEDIA_PLAYBACK</strong>:
+        Required to keep audio playback active when switching apps or turning
+        off the screen.
+      </li>
+      <li>
+        <strong>WAKE_LOCK</strong>: Prevents the device from entering sleep mode
+        during active playback.
+      </li>
+      <li>
+        <strong>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</strong>: Ensures
+        uninterrupted playback during long audiobook sessions.
+      </li>
+    </ul>
+
+    <h2>Internet Access</h2>
+    <ul>
+      <li>
+        <strong>INTERNET</strong>: Required for fetching remote audiobook
+        sources. No user data is transmitted.
+      </li>
+    </ul>
+
+    <h2>Data Sharing</h2>
     <p>
-      本应用不会收集：你的姓名、手机号、邮箱、设备ID、位置信息、账号信息、联系人信息。没有用户登录系统，不会向云端同步任何个人数据。
+      XAudioPlayer does not share any user data with third parties. All data
+      remains on your device.
     </p>
 
-    <h2>4.第三方服务</h2>
+    <h2>Children's Privacy</h2>
     <p>
-      本应用不集成第三方统计、广告、追踪SDK，不会将你的任何信息分享给第三方。
+      XAudioPlayer is suitable for all ages and does not collect information
+      from children.
     </p>
 
-    <h2>5.儿童隐私</h2>
-    <p>本应用面向全年龄段用户，不会刻意收集儿童的任何个人信息。</p>
-
-    <h2>6.政策更新</h2>
+    <h2>Changes to This Policy</h2>
     <p>
-      我们可能会更新这份隐私政策，更新后的页面会更新修订日期，请定期查看本页面。
+      We may update this privacy policy from time to time. Changes will be
+      reflected in the "Last updated" date.
+    </p>
+
+    <h2>Contact Us</h2>
+    <p>
+      If you have any questions about this privacy policy, please contact us at:
+      <strong>memeking2046@gmail.com</strong>
     </p>
   </body>
 </html>
