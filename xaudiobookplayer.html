@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>X Audiobook Player - Professional Audiobook Player</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: #f5f7fa;
+        color: #333;
+        line-height: 1.6;
+      }
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 40px 20px;
+      }
+      .header {
+        text-align: center;
+        padding: 60px 20px 40px;
+        background: linear-gradient(135deg, #1a73e8 0%, #4285f4 100%);
+        color: white;
+        border-radius: 16px;
+        margin-bottom: 40px;
+      }
+      .header h1 {
+        font-size: 2.5em;
+        margin-bottom: 10px;
+      }
+      .header .subtitle {
+        font-size: 1.2em;
+        opacity: 0.9;
+      }
+      .header .download-btn {
+        display: inline-block;
+        margin-top: 25px;
+        padding: 12px 32px;
+        background: white;
+        color: #1a73e8;
+        text-decoration: none;
+        border-radius: 30px;
+        font-weight: 600;
+        transition: transform 0.2s;
+      }
+      .header .download-btn:hover {
+        transform: translateY(-2px);
+      }
+      .section {
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        margin-bottom: 25px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      }
+      .section h2 {
+        color: #1a73e8;
+        margin-bottom: 20px;
+        font-size: 1.5em;
+      }
+      .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+      }
+      .feature {
+        padding: 20px;
+        background: #f8f9fa;
+        border-radius: 10px;
+        border-left: 4px solid #1a73e8;
+      }
+      .feature h3 {
+        color: #202124;
+        margin-bottom: 8px;
+        font-size: 1.1em;
+      }
+      .feature p {
+        color: #5f6368;
+        font-size: 0.95em;
+      }
+      .highlights {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+        margin-top: 15px;
+      }
+      .highlight {
+        text-align: center;
+        padding: 15px;
+        background: #e8f0fe;
+        border-radius: 8px;
+      }
+      .highlight strong {
+        display: block;
+        font-size: 1.8em;
+        color: #1a73e8;
+      }
+      .highlight span {
+        color: #5f6368;
+        font-size: 0.9em;
+      }
+      .languages {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 15px;
+      }
+      .lang-tag {
+        padding: 6px 14px;
+        background: #e8f0fe;
+        color: #1a73e8;
+        border-radius: 20px;
+        font-size: 0.9em;
+      }
+      .footer {
+        text-align: center;
+        padding: 30px 20px;
+        color: #5f6368;
+      }
+      .footer a {
+        color: #1a73e8;
+        text-decoration: none;
+        margin: 0 10px;
+      }
+      @media (max-width: 600px) {
+        .header h1 {
+          font-size: 1.8em;
+        }
+        .section {
+          padding: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>X Audiobook Player</h1>
+        <p class="subtitle">Your Professional Audiobook Companion</p>
+        <a
+          href="https://play.google.com/store/apps/details?id=com.onedao.xaudiobookplayer"
+          class="download-btn">
+          Get it on Google Play
+        </a>
+      </div>
+
+      <div class="section">
+        <h2>About</h2>
+        <p>
+          X Audiobook Player is a powerful yet elegant player designed for
+          audiobook lovers. With intuitive controls, smart features, and
+          multi-language support, it delivers the best listening experience
+          whether you're at home or on the go.
+        </p>
+        <div class="highlights">
+          <div class="highlight">
+            <strong>10+</strong>
+            <span>Supported Languages</span>
+          </div>
+          <div class="highlight">
+            <strong>∞</strong>
+            <span>Unlimited Bookmarks</span>
+          </div>
+          <div class="highlight">
+            <strong>$1</strong>
+            <span>Yearly Premium</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Key Features</h2>
+        <div class="features">
+          <div class="feature">
+            <h3>Smart Sleep Timer</h3>
+            <p>
+              Set by time, by chapters, or custom duration. Fall asleep without
+              missing a beat.
+            </p>
+          </div>
+          <div class="feature">
+            <h3>Auto Skip Intro/Outro</h3>
+            <p>
+              Automatically skip prologues and epilogues for uninterrupted
+              listening.
+            </p>
+          </div>
+          <div class="feature">
+            <h3>Playback Speed Control</h3>
+            <p>
+              Adjust from 0.5x to 3x to match your preferred listening pace.
+            </p>
+          </div>
+          <div class="feature">
+            <h3>Background Playback</h3>
+            <p>
+              Listen while using other apps, with lock screen controls and
+              notifications.
+            </p>
+          </div>
+          <div class="feature">
+            <h3>Chapter Navigation</h3>
+            <p>
+              Easily navigate between chapters with thumbnails and progress
+              indicators.
+            </p>
+          </div>
+          <div class="feature">
+            <h3>Dark Mode</h3>
+            <p>Comfortable day and night with automatic theme switching.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Supported Languages</h2>
+        <p>X Audiobook Player supports the following languages:</p>
+        <div class="languages">
+          <span class="lang-tag">English</span>
+          <span class="lang-tag">简体中文</span>
+          <span class="lang-tag">日本語</span>
+          <span class="lang-tag">한국어</span>
+          <span class="lang-tag">Français</span>
+          <span class="lang-tag">Español</span>
+          <span class="lang-tag">العربية</span>
+          <span class="lang-tag">Italiano</span>
+          <span class="lang-tag">Português</span>
+          <span class="lang-tag">Русский</span>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Premium Subscription</h2>
+        <p>
+          Unlock all premium features with a yearly subscription. Get a 7-day
+          free trial, then just $1.00 per year. Cancel anytime in your Google
+          Play account settings.
+        </p>
+      </div>
+
+      <div class="footer">
+        <p>© 2026 OneDao. All rights reserved.</p>
+        <p>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="mailto:memeking2046@gmail.com">Contact</a>
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
