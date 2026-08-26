@@ -21,6 +21,9 @@
         color: #202124;
         margin-top: 30px;
       }
+      h3 {
+        margin-top: 20px;
+      }
       .updated {
         color: #666;
         font-size: 0.9em;
@@ -50,9 +53,42 @@
       <li>Book source configurations</li>
     </ul>
 
+    <h2>In‑App Subscription</h2>
+    <p>
+      XAudioPlayer offers an auto‑renewable yearly subscription via Google Play
+      billing:
+    </p>
+    <ul>
+      <li>
+        7‑day free trial for new users, then $1.00 per year upon trial
+        expiration.
+      </li>
+      <li>
+        The free‑trial offer may be available only once per Google account,
+        controlled by Google Play.
+      </li>
+      <li>
+        Your subscription will auto‑renew every year unless auto‑renewal is
+        turned off at least 24 hours before the end of current billing cycle.
+      </li>
+      <li>
+        Payment is fully processed by Google Play.
+        <strong
+          >We never receive, store or access your credit‑card, banking or
+          payment details</strong
+        >. The app only receives anonymous subscription‑status tokens to unlock
+        premium features.
+      </li>
+    </ul>
+    <p>
+      You may manage or cancel your subscription at any time in Google Play:
+      Open Play Store → tap your profile icon → Payments & subscriptions →
+      Subscriptions. Cancelling takes effect at the end of your current billing
+      period. Deleting the app will not cancel your active subscription.
+    </p>
+
     <h2>Permissions We Use</h2>
     <p>XAudioPlayer requires certain permissions to function properly:</p>
-
     <h3>Storage Access</h3>
     <ul>
       <li>
@@ -64,8 +100,7 @@
         playback progress.
       </li>
     </ul>
-
-    <h2>Background Playback</h2>
+    <h3>Background Playback</h3>
     <ul>
       <li>
         <strong>FOREGROUND_SERVICE / FOREGROUND_SERVICE_MEDIA_PLAYBACK</strong>:
@@ -81,19 +116,19 @@
         uninterrupted playback during long audiobook sessions.
       </li>
     </ul>
-
-    <h2>Internet Access</h2>
+    <h3>Network</h3>
     <ul>
       <li>
         <strong>INTERNET</strong>: Required for fetching remote audiobook
-        sources. No user data is transmitted.
+        sources and validating Google Play subscription entitlement. No personal
+        user data is transmitted.
       </li>
     </ul>
 
     <h2>Data Sharing</h2>
     <p>
-      XAudioPlayer does not share any user data with third parties. All data
-      remains on your device.
+      XAudioPlayer does not share any user data with third parties. All
+      locally‑stored data remains on your device.
     </p>
 
     <h2>Children's Privacy</h2>
